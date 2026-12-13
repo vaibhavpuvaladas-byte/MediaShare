@@ -1,0 +1,21 @@
+[project]
+name = "project1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vaibhavpuvaladas-byte", email = "vaibhav_puvaladas@srmap.edu.in" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi>=0.166.0",
+    "fastapi-users[sqlalchemy]>=15.0.5",
+    "imagekitio<5",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[tool.uv]
+package = false
