@@ -9,3 +9,4 @@ wheels/
 .env
 # Virtual environments
 .venv
+test.db
